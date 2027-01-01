@@ -1,35 +1,43 @@
-<p align="center">
-  <img src="assets/header.svg" alt="brysmax — Rust mods for Sunrise, Linux homelab, Happy 2027" width="100%" />
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="brysmax" src="./assets/banner-dark.svg" width="100%">
+  </picture>
+</div>
 
-### About
+<br>
 
-Hey, I'm **brysmax** — a developer based in Italy who likes building practical, lightweight tools and tinkering with low-level systems.
-
-Most of my time goes into native **Rust** mods for [Sunrise](https://github.com/sunrise-org/sunrise) (the Rust rewrite of Minecraft: Java Edition) and keeping a self-hosted **Ubuntu** homelab humming on recycled laptop hardware. I prefer clean, fast code over bloat.
-
----
-
-### Selected Projects
-
-| Project | Stack | What it does |
-| :--- | :---: | :--- |
-| **[sunrise-fast-totem](https://github.com/brysmax/sunrise-fast-totem)** | `Rust` | Shift + left-click a Totem of Undying to move it straight to your offhand and lock it there so nothing else swaps it out. |
-| **[sunrise-preventer](https://github.com/brysmax/sunrise-preventer)** | `Rust` | Native Sunrise mod built with `cargo sunrise-mod`, set up with automated source attestation releases. |
-| **[Recovery-30-12-26-Together](https://github.com/brysmax/Recovery-30-12-26-Together)** | `Rust` · `Java` | Fork and workspace for *Together*, a multi-platform campfire menu mod for hanging out with friends in Minecraft. |
+Building native Rust mods for [Sunrise](https://playsunrise.net), tinkering with Linux servers, and keeping tools small, sharp, and honest.
 
 ---
 
-### Focus & Stack
+### Projects
 
-- **Game modding:** Rust, Sunrise (`cargo sunrise-mod`), Java, Minecraft protocol & client-side UX
-- **Systems & homelab:** Ubuntu Server, Tailscale, self-hosted LLM tooling, terminal customization
-- **Workflow:** small focused tools, careful backups before breaking things, shipping when it actually works
+| Repository | Stack | What it does |
+| :--- | :--- | :--- |
+| **[sunrise-fast-totem](https://github.com/brysmax/sunrise-fast-totem)** | Rust | Shift + left-click a Totem of Undying straight to the offhand and lock it against accidental swaps. |
+| **[sunrise-preventer](https://github.com/brysmax/sunrise-preventer)** | Rust | Prevents accidental block breaks, tool misuse, item frame edits, and friendly mob hits. |
+| **[Recovery-30-12-26-Together](https://github.com/brysmax/Recovery-30-12-26-Together)** | Rust · Java | Fork of `Dasko2/Together`, a multi-platform mod for Sunrise and Java Minecraft. |
+| **[opsec-repo](https://github.com/brysmax/opsec-repo)** | Arch Linux | Personal pacman package repository hosting `opsec`. |
+
+<sub>Also tracking upstream Sunrise work via forks: <a href="https://github.com/brysmax/sunrise">sunrise</a> and <a href="https://github.com/brysmax/sunrise-mods">sunrise-mods</a>.</sub>
 
 ---
 
-### Happy New Year — 2027
+### Stack & Environment
 
-Wishing everyone stopping by a calm, sharp, bug-free **2027** — may your builds stay green, your servers stay cool, and your side projects actually make it past `v0.1`.
+- **Modding** — Rust (native Sunrise SDK), Java, Minecraft `26.3`
+- **Systems** — Ubuntu Server, Arch Linux, Tailscale, terminal customization
+- **Approach** — Minimal defaults, explicit backups, zero bloat
 
-*Buon 2027 a tutti quelli che passano di qui.* ✦
+---
+
+### Elsewhere
+
+- **TikTok** — [@ayobrysmax](https://www.tiktok.com/@ayobrysmax)
+- **GitHub** — [@brysmax](https://github.com/brysmax)
+
+---
+
+<sub><strong>2027</strong> — fewer noisy experiments, cleaner releases, more things that hold up. · <em>Buon 2027.</em></sub>
