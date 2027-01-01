@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" fill="none">
+  <defs>
+    <clipPath id="card">
+      <rect width="900" height="210" rx="16"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#140e24"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="52%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="starGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#fb7185" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="210" fill="url(#bg)"/>
+    <rect width="900" height="210" fill="url(#grid)"/>
+    <ellipse cx="775" cy="95" rx="230" ry="175" fill="url(#glowPurple)"/>
+    <ellipse cx="140" cy="180" rx="230" ry="150" fill="url(#glowCyan)"/>
+
+    <!-- Subtle top window dots -->
+    <circle cx="34" cy="30" r="4.5" fill="#fb7185" fill-opacity="0.9"/>
+    <circle cx="50" cy="30" r="4.5" fill="#fbbf24" fill-opacity="0.9"/>
+    <circle cx="66" cy="30" r="4.5" fill="#34d399" fill-opacity="0.9"/>
+    <text x="84" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">~/brysmax</text>
+
+    <!-- Year pill -->
+    <rect x="734" y="18" width="134" height="24" rx="12" fill="#1e293b" fill-opacity="0.72" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <text x="801" y="34" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.6">✦ HAPPY 2027</text>
+
+    <!-- Main wordmark -->
+    <text x="48" y="109" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.4">brysmax</text>
+    <rect x="48" y="123" width="212" height="3.5" rx="1.75" fill="url(#accent)"/>
+
+    <!-- Subtitle -->
+    <text x="48" y="157" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">Rust mods for Sunrise  ·  Linux homelab  ·  late-night builds</text>
+    <text x="48" y="181" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">Italy  ·  small focused tools that actually work</text>
+
+    <!-- Minimalist right-side 2027 spark motif -->
+    <g transform="translate(778, 126)">
+      <path d="M0 -34 L5 -8 L31 0 L5 8 L0 34 L-5 8 L-31 0 L-5 -8 Z" fill="url(#starGrad)"/>
+      <path d="M44 -28 L46 -18 L56 -16 L46 -14 L44 -4 L42 -14 L32 -16 L42 -18 Z" fill="#38bdf8" fill-opacity="0.85"/>
+      <circle cx="-38" cy="24" r="2.8" fill="#fbbf24" fill-opacity="0.85"/>
+      <circle cx="30" cy="31" r="2.2" fill="#34d399" fill-opacity="0.85"/>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="209" rx="15.5" stroke="#334155" stroke-opacity="0.7"/>
+</svg>
