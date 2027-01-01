@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  Hey, I'm <strong>brysmax</strong> 👋 — writing small, sharp Rust mods for <a href="https://playsunrise.net">Sunrise</a> and running my own Linux boxes.
+  Hey, I'm <strong>brysmax</strong> — writing small, sharp Rust mods for <a href="https://playsunrise.net">Sunrise</a> and running my own Linux boxes.
 </p>
 
 <div align="center">
@@ -25,7 +25,7 @@
   </picture>
 </div>
 
-### ⚡ Featured Mods
+### Featured Mods
 
 <table>
   <tr>
@@ -50,14 +50,14 @@
   </tr>
 </table>
 
-### 📦 Repositories
+### Repositories
 
 | Project | Stack | Summary |
 | :--- | :--- | :--- |
-| ⚡ **[sunrise-fast-totem](https://github.com/brysmax/sunrise-fast-totem)** | Rust | Shift + left-click a Totem of Undying straight to offhand and lock slot `45`. |
-| 🛡️ **[sunrise-preventer](https://github.com/brysmax/sunrise-preventer)** | Rust | Stops accidental block breaks, tool misuse, item frame edits, and friendly hits. |
-| 🧩 **[Recovery-30-12-26-Together](https://github.com/brysmax/Recovery-30-12-26-Together)** | Rust · Java | Fork of `Dasko2/Together`, multi-platform mod for Sunrise & Java Minecraft. |
-| 📦 **[opsec-repo](https://github.com/brysmax/opsec-repo)** | Arch Linux | Personal pacman repository hosting the `opsec` package. |
+| **[sunrise-fast-totem](https://github.com/brysmax/sunrise-fast-totem)** | Rust | Shift + left-click a Totem of Undying straight to offhand and lock slot `45`. |
+| **[sunrise-preventer](https://github.com/brysmax/sunrise-preventer)** | Rust | Stops accidental block breaks, tool misuse, item frame edits, and friendly hits. |
+| **[Recovery-30-12-26-Together](https://github.com/brysmax/Recovery-30-12-26-Together)** | Rust · Java | Fork of `Dasko2/Together`, multi-platform mod for Sunrise & Java Minecraft. |
+| **[opsec-repo](https://github.com/brysmax/opsec-repo)** | Arch Linux | Personal pacman repository hosting the `opsec` package. |
 
 <sub>Tracking upstream Sunrise via forks: <a href="https://github.com/brysmax/sunrise">sunrise</a> · <a href="https://github.com/brysmax/sunrise-mods">sunrise-mods</a></sub>
 
@@ -71,17 +71,17 @@
   </picture>
 </div>
 
-### 🔧 Stack & Setup
+### Stack & Setup
 
-- 🦀 **Modding** — Rust (native Sunrise SDK `94256510`), Java, Minecraft `26.3`
-- 🐧 **Homelab** — Ubuntu Server, Arch Linux, Tailscale mesh, custom terminal setup
-- 📐 **Rules** — Keep backups first, ship only what works, zero bloat
+- **Modding** — Rust (native Sunrise SDK `94256510`), Java, Minecraft `26.3`
+- **Homelab** — Ubuntu Server, Arch Linux, Tailscale mesh, custom terminal setup
+- **Rules** — Keep backups first, ship only what works, zero bloat
 
-### 🔗 Elsewhere
+### Elsewhere
 
 - **TikTok** → [@ayobrysmax](https://www.tiktok.com/@ayobrysmax)
 - **GitHub** → [@brysmax](https://github.com/brysmax)
 
 <p align="center">
-  <sub>🎉 <strong>2027</strong> — building cleaner stuff, one commit at a time. · <em>Buon anno nuovo!</em></sub>
+  <sub><strong>2027</strong> — building cleaner stuff, one commit at a time. · <em>Buon anno nuovo!</em></sub>
 </p>
